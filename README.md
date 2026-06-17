@@ -1,10 +1,10 @@
 # first-pr-demo
 
-This is a demostration repository for learning how to contribute to open source projects.
+This is a demonstration repository for learning how to contribute to open source projects.
 
 ## Getting Started
 
-Clone the repository and start explroing the code.
+Clone the repository and start exploring the code.
 
 ## Contributing
 
